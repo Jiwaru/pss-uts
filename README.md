@@ -100,16 +100,3 @@ Data database tetap aman di volume Docker `dbdata`.
 -   Untuk kolom produk foto: bisa dihapus melalui migrasi, model, dan view seperti penjelasan sebelumnya.
 
 Aplikasi sekarang siap digunakan, dijalankan, dan didemokan dengan lingkungan yang seragam, stabil, dan mudah di maintenance.
-
-<span style="display:none">[^1][^2][^3][^4][^5][^6][^7][^8]</span>
-
-<div align="center">⁂</div>
-
-[^1]: https://www.digitalocean.com/community/tutorials/how-to-install-and-set-up-laravel-with-docker-compose-on-ubuntu-20-04-id
-[^2]: https://id.linkedin.com/pulse/docker-compose-laravel-postgresql-react-vite-muhamad-rafli-nur-ikhsan
-[^3]: https://www.petanikode.com/laravel-11/
-[^4]: https://www.youtube.com/watch?v=hgQgFjlCb_A
-[^5]: https://dev.to/francescoxx/php-crud-rest-api-with-docker-2c3f
-[^6]: https://course-net.com/blog/tutorial-crud-laravel-10/
-[^7]: https://qadrlabs.com/post/tutorial-dockerize-aplikasi-laravel-12-memahami-containerisasi-untuk-development-environment
-[^8]: https://www.malasngoding.com/tutorial-membuat-crud-dengan-laravel/

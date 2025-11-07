@@ -1,0 +1,34 @@
+services:
+  db:
+    image: mysql:8.0
+    container_name: db-laravel
+    restart: unless-stopped
+    environment:
+      MYSQL_DATABASE: laravel_db
+      MYSQL_ROOT_PASSWORD: secret123
+      MYSQL_USER: laravel
+      MYSQL_PASSWORD: passlaravel
+    volumes:
+      - dbdata:/var/lib/mysql
+    ports:
+      - "3307:3306"
+
+  web:
+    build: .
+    container_name: web-laravel
+    restart: unless-stopped
+    depends_on:
+      - db
+    ports:
+      - "8001:80"
+    environment:
+      DB_HOST: db
+      DB_DATABASE: laravel_db
+      DB_USERNAME: laravel
+      DB_PASSWORD: passlaravel
+    volumes:
+      - .:/var/www/html
+
+volumes:
+  dbdata:
+    driver: local
